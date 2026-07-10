@@ -1,0 +1,9 @@
+export { Hero } from "./hero";
+export { AboutSummary } from "./about-summary";
+export { PrincipalMessage } from "./principal-message";
+export { VisionMission } from "./vision-mission";
+export { AdmissionInfo } from "./admission-info";
+export { NewsEvents } from "./news-events";
+export { Testimonials } from "./testimonials";
+export { CTASection } from "./cta-section";
+export { Features } from "./features";
