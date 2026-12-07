@@ -1,4 +1,4 @@
-import { createSeed, DEMO_KEY } from './seed';
+import { createSeed, DEMO_KEY, ensureDemoStaff } from './seed';
 import type { DemoStore, DemoUser, Role } from './types';
 
 const SESSION_KEY = 'sms_demo_session_v1';
@@ -31,7 +31,7 @@ export function loadStore(): DemoStore {
       gateLogs: parsed.gateLogs ?? seed.gateLogs,
       assignments: parsed.assignments ?? seed.assignments,
     };
-    return merged;
+    return ensureDemoStaff(merged);
   } catch {
     const seed = createSeed();
     try { localStorage.setItem(DEMO_KEY, JSON.stringify(seed)); } catch {}

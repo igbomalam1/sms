@@ -30,6 +30,7 @@ export function createSeed(): DemoStore {
       { id: 'u_ict', role: 'ict', name: 'Mr. Ibrahim Musa', email: 'ict@school.com', password: 'demo123', department: 'ICT', staffId: 'STF-ICT-001' },
       { id: 'u_teacher1', role: 'teacher', name: 'Mr. Adebayo Johnson', email: 'teacher@school.com', password: 'demo123', staffId: 'STF-TCH-001', department: 'Science', assignedClassIds: ['JSS2A', 'SSS1A'], assignedSubjectIds: ['MTH', 'BSC'] },
       { id: 'u_teacher2', role: 'teacher', name: 'Mrs. Ngozi Uche', email: 'teacher2@school.com', password: 'demo123', staffId: 'STF-TCH-002', department: 'Languages', assignedClassIds: ['JSS2A'], assignedSubjectIds: ['ENG'] },
+      { id: 'u_usman', role: 'teacher', name: 'Usman', email: 'usman@school.com', password: 'demo123', staffId: 'STAFF-001', department: 'ICT' },
       { id: 'u_gate', role: 'gate', name: 'Mr. Musa Garba', email: 'gate@school.com', password: 'demo123', staffId: 'STF-GAT-001', department: 'Security' },
       { id: 'u_librarian', role: 'librarian', name: 'Ms. Kemi Ojo', email: 'library@school.com', password: 'demo123', staffId: 'STF-LIB-001', department: 'Library' },
       { id: 'u_transport', role: 'transport', name: 'Mr. Emeka Obi', email: 'transport@school.com', password: 'demo123', staffId: 'STF-TRN-001', department: 'Transport' },
@@ -49,12 +50,14 @@ export function createSeed(): DemoStore {
       { id: 'st3', staffId: 'STF-ACC-001', name: 'Mrs. Funke Balogun', role: 'accountant', email: 'bursar@school.com', phone: '+234800000003', department: 'Finance', status: 'active', basicSalary: 200000, allowances: 50000, deductions: 20000 },
       { id: 'st4', staffId: 'STF-GAT-001', name: 'Mr. Musa Garba', role: 'gate', email: 'gate@school.com', phone: '+234800000004', department: 'Security', status: 'active', basicSalary: 80000, allowances: 15000, deductions: 5000 },
       { id: 'st5', staffId: 'STF-EXM-001', name: 'Mr. Tunde Lawal', role: 'examiner', email: 'examiner@school.com', phone: '+234800000005', department: 'Academics', status: 'active', basicSalary: 190000, allowances: 40000, deductions: 15000 },
+      { id: 'st_usman', staffId: 'STAFF-001', name: 'Usman', role: 'teacher', email: 'usman@school.com', phone: '+2349042714164', department: 'ICT', status: 'active', basicSalary: 150000, allowances: 30000, deductions: 10000 },
     ],
     staffAttendanceCodes: [
       { id: 'code1', staffId: 'STF-TCH-001', staffName: 'Mr. Adebayo Johnson', code: 'TCH-4821', date: todayStr, used: false, createdAt: new Date().toISOString() },
       { id: 'code2', staffId: 'STF-TCH-002', staffName: 'Mrs. Ngozi Uche', code: 'TCH-7732', date: todayStr, used: false, createdAt: new Date().toISOString() },
       { id: 'code3', staffId: 'STF-ACC-001', staffName: 'Mrs. Funke Balogun', code: 'ACC-1190', date: todayStr, used: false, createdAt: new Date().toISOString() },
       { id: 'code4', staffId: 'STF-GAT-001', staffName: 'Mr. Musa Garba', code: 'GAT-5501', date: todayStr, used: true, usedAt: new Date().toISOString(), createdAt: new Date().toISOString() },
+      { id: 'code_usman', staffId: 'STAFF-001', staffName: 'Usman', code: 'STAFF00', date: todayStr, used: false, createdAt: new Date().toISOString() },
     ],
     staffAttendance: [
       { id: 'sa1', staffId: 'STF-GAT-001', staffName: 'Mr. Musa Garba', role: 'gate', date: todayStr, time: '07:10 AM', status: 'present', method: 'code' },
@@ -189,4 +192,47 @@ export function createSeed(): DemoStore {
       { id: 'al1', actorId: 'u_bursar', actorName: 'Mrs. Funke Balogun', action: 'PAYMENT_APPROVED', details: 'Approved TRX-1001 for John Doe (NGN 100,000)', date: new Date().toISOString() },
     ],
   };
+}
+
+/**
+ * Demo staff seeded for daily check-in: Usman / STAFF-001, code STAFF00.
+ * Browsers with an older localStorage store keep their own staff and code
+ * arrays after the merge in loadStore(), so this upserts the demo staff
+ * account and a fresh single-use code for TODAY on every load. Without it,
+ * the daily code would go stale whenever the demo store was created on an
+ * earlier day.
+ */
+export function ensureDemoStaff(store: DemoStore): DemoStore {
+  const todayStr = iso(new Date());
+  const staffId = 'STAFF-001';
+
+  let users = store.users;
+  if (!users.some(u => u.staffId === staffId)) {
+    users = [
+      ...users,
+      { id: 'u_usman', role: 'teacher', name: 'Usman', email: 'usman@school.com', password: 'demo123', staffId, department: 'ICT' },
+    ];
+  }
+
+  let staff = store.staff;
+  if (!staff.some(s => s.staffId === staffId)) {
+    staff = [
+      { id: 'st_usman', staffId, name: 'Usman', role: 'teacher', email: 'usman@school.com', phone: '+2349042714164', department: 'ICT', status: 'active', basicSalary: 150000, allowances: 30000, deductions: 10000 },
+      ...staff,
+    ];
+  }
+
+  let staffAttendanceCodes = store.staffAttendanceCodes;
+  if (!staffAttendanceCodes.some(c => c.staffId === staffId && c.date === todayStr)) {
+    staffAttendanceCodes = [
+      { id: uid2('code'), staffId, staffName: 'Usman', code: 'STAFF00', date: todayStr, used: false, createdAt: new Date().toISOString() },
+      ...staffAttendanceCodes,
+    ];
+  }
+
+  return { ...store, users, staff, staffAttendanceCodes };
+}
+
+function uid2(prefix: string): string {
+  return `${prefix}_${Math.random().toString(36).slice(2, 9)}`;
 }
