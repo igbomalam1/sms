@@ -1,0 +1,85 @@
+ feedback where enabled.
+• Follow assignment deadlines and relevant academic activities.
+Access without a smartphone
+The portal is web-based and designed for phones, tablets and computers. Parents can use a school computer or
+another internet-enabled device. Student name and ID should identify the correct student, but should not be the
+only authentication factor; the school should issue a secure access PIN or credential and provide a controlled
+recovery process.
+
+=== PAGE 9 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 9
+8. Financial management and payroll
+The platform connects student fee accounts, payment records and staff salary administration.
+PARENT
+PAYMENT RECEIPT
+Student fees and payment management
+• Configure fee schedules, invoices, levies, discounts and approved concessions.
+• Maintain a separate financial account for each student.
+• Allow parents to review charges, payments and outstanding balances.
+• Support online payments through an integrated provider and manual recording of approved bank transfers or cash.
+• Confirm online transactions through the payment provider before updating balances.
+• Generate digital receipts, retain transaction references and support approved instalment plans.
+• Provide management with collections, outstanding balances and termly financial reports.
+Staff payroll and salary management
+• Maintain confidential salary profiles, basic salary and approved allowances.
+• Record authorised deductions, advances, bonuses and incentives.
+• Prepare monthly payroll for review and approval.
+• Record salary payments, maintain payroll history and generate payslips.
+Financial access is restricted to authorised owners, administrators and finance personnel. Teachers and other staff do not
+automatically see parent contact details or student financial records.
+
+=== PAGE 10 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 10
+9. Communication, approvals and school
+engagement
+Official communication is managed centrally so the school retains control over what is sent to parents and staff.
+TEACHER
+DRAFT
+APPROVER
+✓
+Communication workflow
+• Teachers can draft parent feedback, student observations, class announcements and assignment updates.
+• Draft communications remain pending until approved by a principal, administrator or owner with the appropriate
+permission.
+• Approvers can approve, reject or request changes.
+• The system records who created, reviewed and approved each communication, including the time.
+• Approved notices can be published to relevant parents, students or staff.
+Notification channels
+The platform can provide portal notifications and support email and SMS integrations. SMS and other usage-based
+third-party services should be priced transparently and configured according to the school's preference. The
+approval workflow helps maintain consistent school messaging and prevents unauthorised communications.
+
+=== PAGE 11 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 11
+10. Additional integrated school operations
+The complete platform also accommodates these operational areas within the agreed system scope.
+MODULE CAPABILITIES
+Admissions and student
+records
+Admission enquiries, applicant records, enrolment, student profiles, transfers, promotion,
+graduation and academic history.
+Staff administration Employment records, departments, duties, leave applications and approvals, attendance
+history and activity records.
+Library and resources Book catalogue, borrowing and returns, overdue records, student borrowing history and
+learning resources.
+Transport Bus and driver records, routes, student allocation, transport fees and boarding or drop-off
+records.
+Student welfare Restricted health and emergency information, health incidents, disciplinary records,
+counselling and learning support notes.
+Reporting and data Academic analysis, class comparisons, downloadable reports, spreadsheet imports, data
+exports and multi-term records.
+These capabilities follow school policy and configured permissions. Sensitive welfare and health information receives stricter access
+controls.
+
+=== PAGE 12 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 12
+11. User roles, privacy and security
+Each person receives an individual account and access limited to the information and actions required for their
+responsibilities.
+ROLE TYPICAL ACCESS
+Owner / super administrator School-wide oversight, configuration, financial and operational reports, permissions and
+approvals.

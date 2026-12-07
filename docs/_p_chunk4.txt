@@ -1,0 +1,76 @@
+Principal / administrator Assigned school administration, staff and student operations, attendance codes, approvals and
+reporting.
+Teachers Assigned classes and subjects, attendance verification, lesson plans, assignments, scores and
+approved feedback drafts.
+Accountants Fee accounts, invoices, receipts, payments, reconciliation and payroll tasks where authorised.
+Gate personnel Attendance code distribution and assigned student arrival or collection verification tasks.
+Parents / guardians Their linked children's permitted attendance, academic, communication and financial records.
+Students Their own permitted assignments, timetable, learning materials and published academic
+records.
+Security and accountability controls
+• Individual staff accounts; shared devices do not mean shared credentials.
+• Password or secure PIN authentication, controlled account recovery and automatic logout after inactivity.
+• Role-based permissions and the ability to revoke access when a staff member leaves.
+• Audit logs for sensitive actions, approvals and changes to academic or financial records.
+• Secure data transmission, appropriate encryption, regular backups and recovery arrangements.
+• Privacy controls designed with applicable Nigerian data protection requirements in mind.
+The school retains ownership of its school records and should be able to request data exports in agreed formats. Retention, recovery
+and service-level arrangements should be documented during implementation.
+
+=== PAGE 13 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 13
+12. Investment and operating model
+A straightforward deployment payment followed by a per-student, per-term maintenance contribution.
+COST AMOUNT BASIS
+Initial deployment and activation ₦100,000 One-time payment
+Nursery and Primary student fee ₦300 Per student, per term
+Secondary student fee ₦500 Per student, per term
+What the one-time deployment payment covers
+• Domain registration and first-year hosting arrangements.
+• Initial server and database deployment and configuration.
+• School-specific platform setup and activation.
+• A free school landing/front page.
+• Initial school structure, account setup and onboarding.
+What the termly student fee supports
+• Ongoing hosting and server maintenance.
+• Database maintenance and infrastructure services.
+• Server capacity upgrades as required.
+• Software maintenance and routine updates.
+• Data backups and ongoing platform operation.
+• Technical support within the agreed support scope.
+Illustrative termly calculation
+STUDENT GROUP NUMBER RATE TERM TOTAL
+Nursery / Primary 300 ₦300 ₦90,000
+Secondary 200 ₦500 ₦100,000
+Total 500 — ₦190,000
+For this example, the initial deployment payment is ₦100,000 and the recurring student fee is ₦190,000 per term. Actual termly fees
+are calculated using the school's enrolled student numbers in each section.
+Cost transparency
+The termly fee is intended to remove the need for the school to separately manage annual domain, database and
+server renewals. Payment gateway charges, SMS charges and other third-party usage-based costs should be
+disclosed separately where they apply. Work outside the agreed scope can be quoted separately.
+
+=== PAGE 14 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 14
+13. Deployment and school onboarding
+The platform is configured around the school's structure and operating policies.
+• Confirm school identity, sections, classes, arms, subjects and academic calendar.
+• Set up owner, administrator, teacher, finance and gate personnel accounts.
+• Configure attendance rules, daily code generation, student verification and checkout procedures.
+• Configure grading scales, assessment weights, report card formats and examination settings.
+• Set up fee schedules, payment methods, approval workflows and payroll rules.
+• Import available student and staff records from agreed spreadsheets.
+• Apply school branding to the portal, report cards, receipts and landing page.
+• Train designated users and test the main workflows before school-wide use.
+A connected school, with clearer control
+The Devi School Management System is designed to give school owners visibility across the institution, help
+teachers focus on teaching, support parents with timely and transparent information, and keep important school
+records organised and traceable.
+DEVI SOFTWARE SOLUTIONS
+Built Different. Built Full Stack.
+Email: ibngahd01@gmail.com | hi@devicodes.xyz
+Phone / WhatsApp: +2349042714164
+CAC: RC 9504147
+Partner office: Suite 220, Sansani Plaza, along Abuja/Keffi Expressway, Ado, Karu, Nasarawa State

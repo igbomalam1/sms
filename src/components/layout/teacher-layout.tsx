@@ -1,20 +1,24 @@
-"use client";
+﻿"use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { useState } from "react";
-import { useRouter } from "next/navigation";
 import {
-  LayoutDashboard, BookOpen, FileText, Laptop, FolderOpen, Bell, LogOut, Menu, X, CalendarCheck, PlayCircle
+  LayoutDashboard, BookOpen, FileText, Laptop, FolderOpen, LogOut, Menu, X, CalendarCheck, PlayCircle, ClipboardList, UserCheck
 } from "lucide-react";
 import { NotificationPanel } from "@/components/ui/notification-panel";
+import { DemoSessionBar } from "@/components/demo/demo-session-bar";
+import { useDemo } from "@/lib/demo/use-demo-store";
 
 const navItems = [
   { href: "/teacher/dashboard", label: "Dashboard", icon: LayoutDashboard },
+  { href: "/teacher/checkin", label: "My Check-In", icon: UserCheck },
   { href: "/teacher/classes", label: "My Classes", icon: BookOpen },
-  { href: "/teacher/attendance", label: "Attendance", icon: CalendarCheck },
+  { href: "/teacher/attendance", label: "Student Attendance", icon: CalendarCheck },
   { href: "/teacher/assignments", label: "Assignments", icon: FileText },
+  { href: "/teacher/results", label: "Results", icon: FileText },
+  { href: "/teacher/exams", label: "Exam Prep", icon: ClipboardList },
   { href: "/teacher/cbt", label: "CBT", icon: Laptop },
   { href: "/teacher/materials", label: "Materials", icon: FolderOpen },
   { href: "/teacher/elearning", label: "E-Learning", icon: PlayCircle },
@@ -23,7 +27,10 @@ const navItems = [
 export function TeacherLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
+  const { setSessionUser } = useDemo();
   const [isOpen, setIsOpen] = useState(false);
+
+  const logout = () => { setSessionUser(null); router.push("/auth/login"); };
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -51,22 +58,15 @@ export function TeacherLayout({ children }: { children: React.ReactNode }) {
               const Icon = item.icon;
               const isActive = pathname === item.href;
               return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className={cn(
-                    "flex items-center px-3 py-2.5 rounded-lg text-sm font-medium transition-colors",
-                    isActive ? "bg-green-50 text-green-700" : "text-gray-600 hover:bg-gray-50 hover:text-gray-900"
-                  )}
-                >
-                  <Icon className="h-5 w-5 mr-3" />
-                  {item.label}
+                <Link key={item.href} href={item.href}
+                  className={cn("flex items-center px-3 py-2.5 rounded-lg text-sm font-medium transition-colors",
+                    isActive ? "bg-green-50 text-green-700" : "text-gray-600 hover:bg-gray-50 hover:text-gray-900")}>
+                  <Icon className="h-5 w-5 mr-3" />{item.label}
                 </Link>
               );
             })}
-            <button onClick={() => router.push("/auth/login")} className="flex items-center w-full px-3 py-2.5 rounded-lg text-sm font-medium text-gray-600 hover:bg-gray-50 mt-4">
-              <LogOut className="h-5 w-5 mr-3" />
-              Logout
+            <button onClick={logout} className="flex items-center w-full px-3 py-2.5 rounded-lg text-sm font-medium text-gray-600 hover:bg-gray-50 mt-4">
+              <LogOut className="h-5 w-5 mr-3" />Logout
             </button>
           </nav>
         </aside>
@@ -77,36 +77,34 @@ export function TeacherLayout({ children }: { children: React.ReactNode }) {
             <aside className="fixed left-0 top-0 h-full w-64 bg-white shadow-xl z-50 p-4">
               <div className="flex items-center justify-between mb-4 pb-4 border-b">
                 <span className="font-semibold">Navigation</span>
-                <button onClick={() => setIsOpen(false)} className="p-1 rounded-lg hover:bg-gray-100">
-                  <X className="h-5 w-5" />
-                </button>
+                <button onClick={() => setIsOpen(false)} className="p-1 rounded-lg hover:bg-gray-100"><X className="h-5 w-5" /></button>
               </div>
               <nav className="space-y-1">
                 {navItems.map((item) => {
                   const Icon = item.icon;
                   const isActive = pathname === item.href;
                   return (
-                    <Link
-                      key={item.href}
-                      href={item.href}
-                      onClick={() => setIsOpen(false)}
-                      className={cn(
-                        "flex items-center px-3 py-2.5 rounded-lg text-sm font-medium transition-colors",
-                        isActive ? "bg-green-50 text-green-700" : "text-gray-600 hover:bg-gray-50"
-                      )}
-                    >
-                      <Icon className="h-5 w-5 mr-3" />
-                      {item.label}
+                    <Link key={item.href} href={item.href} onClick={() => setIsOpen(false)}
+                      className={cn("flex items-center px-3 py-2.5 rounded-lg text-sm font-medium transition-colors",
+                        isActive ? "bg-green-50 text-green-700" : "text-gray-600 hover:bg-gray-50")}>
+                      <Icon className="h-5 w-5 mr-3" />{item.label}
                     </Link>
                   );
                 })}
+                <button onClick={logout} className="flex items-center w-full px-3 py-2.5 rounded-lg text-sm font-medium text-gray-600 hover:bg-gray-50 mt-4">
+                  <LogOut className="h-5 w-5 mr-3" />Logout
+                </button>
               </nav>
             </aside>
           </div>
         )}
 
-        <main className="flex-1 p-6">{children}</main>
+        <main className="flex-1 p-6">
+          <DemoSessionBar tone="green" />
+          {children}
+        </main>
       </div>
     </div>
   );
 }
+

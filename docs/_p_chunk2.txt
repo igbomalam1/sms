@@ -1,0 +1,75 @@
+esent.
+• The teacher confirms presence; the system records the verification time and updates the attendance status.
+Checkout workflow
+• At closing time, the teacher records the student's checkout.
+• The system records departure time and makes the status available to authorised personnel.
+• Parents can receive a departure notification where notifications are enabled.
+• Missing checkout records and exceptional departures can be reviewed by management.
+This helps distinguish between a parent reporting that a child has left home and a teacher confirming that the child
+actually arrived. The school can also maintain authorised pickup persons and record who collected a student.
+
+=== PAGE 6 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 6
+5. Academic management and weekly teaching
+progress
+Teachers receive a structured workspace for the classes and subjects assigned to them.
+Teaching and curriculum management
+• Allocate teachers to classes, arms and subjects.
+• Maintain lesson plans, schemes of work, academic calendars and examination schedules.
+• Give teachers access to approved lesson materials and weekly teaching plans relevant to their assignments.
+• Allow teachers to record the topic taught, add a lesson summary and note learning challenges.
+• Create homework and assignments from topics taught, set deadlines and record submissions, grades and feedback.
+Weekly teaching progress and achievement
+TEACHER
+Lesson 1
+Lesson 2
+Lesson 3
+WEEKLY REPORT
+• Teachers tick off lessons completed against the weekly plan.
+• They record weekly achievements, topics requiring revision and lessons not completed, including reasons.
+• They submit weekly progress for management review.
+• Management compares scheduled lessons with completed lessons and identifies gaps in curriculum coverage.
+This creates a record of what was planned, what was taught and what remains outstanding, helping management
+review curriculum coverage and support staff.
+
+=== PAGE 7 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 7
+6. Tests, examinations and result processing
+The platform organises assessment from question preparation through marking, approval and parent access.
+Question bank and examination preparation
+• Maintain questions by subject, class, topic and difficulty.
+• Allow teachers to select approved questions from school learning materials and brochures, or create new questions.
+• Prepare papers with instructions, duration and mark allocation; save drafts and print with one action.
+• Maintain examination schedules and assessment records.
+Continuous assessment and automatic computation
+• Record tests, assignments, classwork and other continuous assessment scores.
+• Apply the school's configured assessment structure to examination marks.
+• Automatically calculate totals, grades, remarks and configured result fields.
+• Automatically mark suitable objective questions; teachers mark subjective responses.
+• Allow authorised staff to review and approve results before publication.
+Result access and release control
+• Parents can view approved results online, download PDFs or print them.
+• Parents can request to collect printed results from the school.
+• Management can restrict selected record or result access for documented reasons, including outstanding school or
+examination fees.
+• Restrictions are configurable by record type, with the reason and responsible administrator recorded.
+Result corrections and changes to published records require appropriate permission and leave an audit trail. The school can configure
+grading scales, assessment weights, report formats and promotion rules.
+
+=== PAGE 8 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 8
+7. Parent and student portals
+The parent portal gives families a direct way to follow school activities and their children's progress.
+Parent portal
+• One parent account can be linked to all their children enrolled in the school.
+• View attendance submissions, teacher verification, checkout records and available notifications.
+• Access approved test scores, examination results, assignments and academic reports.
+• View approved teacher feedback, school announcements, timetables and academic calendars.
+• Review invoices, payment history, receipts and outstanding balances.
+• Download or print approved results, or request a printed copy from the school.
+Student portal
+• Access permitted academic records, assignments, timetables and learning materials.
+• View published results and teacher

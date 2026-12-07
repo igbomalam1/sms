@@ -1,0 +1,103 @@
+sons completed against the weekly plan.
+• They record weekly achievements, topics requiring revision and lessons not completed, including reasons.
+• They submit weekly progress for management review.
+• Management compares scheduled lessons with completed lessons and identifies gaps in curriculum coverage.
+This creates a record of what was planned, what was taught and what remains outstanding, helping management
+review curriculum coverage and support staff.
+
+=== PAGE 7 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 7
+6. Tests, examinations and result processing
+The platform organises assessment from question preparation through marking, approval and parent access.
+Question bank and examination preparation
+• Maintain questions by subject, class, topic and difficulty.
+• Allow teachers to select approved questions from school learning materials and brochures, or create new questions.
+• Prepare papers with instructions, duration and mark allocation; save drafts and print with one action.
+• Maintain examination schedules and assessment records.
+Continuous assessment and automatic computation
+• Record tests, assignments, classwork and other continuous assessment scores.
+• Apply the school's configured assessment structure to examination marks.
+• Automatically calculate totals, grades, remarks and configured result fields.
+• Automatically mark suitable objective questions; teachers mark subjective responses.
+• Allow authorised staff to review and approve results before publication.
+Result access and release control
+• Parents can view approved results online, download PDFs or print them.
+• Parents can request to collect printed results from the school.
+• Management can restrict selected record or result access for documented reasons, including outstanding school or
+examination fees.
+• Restrictions are configurable by record type, with the reason and responsible administrator recorded.
+Result corrections and changes to published records require appropriate permission and leave an audit trail. The school can configure
+grading scales, assessment weights, report formats and promotion rules.
+
+=== PAGE 8 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 8
+7. Parent and student portals
+The parent portal gives families a direct way to follow school activities and their children's progress.
+Parent portal
+• One parent account can be linked to all their children enrolled in the school.
+• View attendance submissions, teacher verification, checkout records and available notifications.
+• Access approved test scores, examination results, assignments and academic reports.
+• View approved teacher feedback, school announcements, timetables and academic calendars.
+• Review invoices, payment history, receipts and outstanding balances.
+• Download or print approved results, or request a printed copy from the school.
+Student portal
+• Access permitted academic records, assignments, timetables and learning materials.
+• View published results and teacher feedback where enabled.
+• Follow assignment deadlines and relevant academic activities.
+Access without a smartphone
+The portal is web-based and designed for phones, tablets and computers. Parents can use a school computer or
+another internet-enabled device. Student name and ID should identify the correct student, but should not be the
+only authentication factor; the school should issue a secure access PIN or credential and provide a controlled
+recovery process.
+
+=== PAGE 9 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 9
+8. Financial management and payroll
+The platform connects student fee accounts, payment records and staff salary administration.
+PARENT
+PAYMENT RECEIPT
+Student fees and payment management
+• Configure fee schedules, invoices, levies, discounts and approved concessions.
+• Maintain a separate financial account for each student.
+• Allow parents to review charges, payments and outstanding balances.
+• Support online payments through an integrated provider and manual recording of approved bank transfers or cash.
+• Confirm online transactions through the payment provider before updating balances.
+• Generate digital receipts, retain transaction references and support approved instalment plans.
+• Provide management with collections, outstanding balances and termly financial reports.
+Staff payroll and salary management
+• Maintain confidential salary profiles, basic salary and approved allowances.
+• Record authorised deductions, advances, bonuses and incentives.
+• Prepare monthly payroll for review and approval.
+• Record salary payments, maintain payroll history and generate payslips.
+Financial access is restricted to authorised owners, administrators and finance personnel. Teachers and other staff do not
+automatically see parent contact details or student financial records.
+
+=== PAGE 10 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 10
+9. Communication, approvals and school
+engagement
+Official communication is managed centrally so the school retains control over what is sent to parents and staff.
+TEACHER
+DRAFT
+APPROVER
+✓
+Communication workflow
+• Teachers can draft parent feedback, student observations, class announcements and assignment updates.
+• Draft communications remain pending until approved by a principal, administrator or owner with the appropriate
+permission.
+• Approvers can approve, reject or request changes.
+• The system records who created, reviewed and approved each communication, including the time.
+• Approved notices can be published to relevant parents, students or staff.
+Notification channels
+The platform can provide portal notifications and support email and SMS integrations. SMS and other usage-based
+third-party services should be priced transparently and configured according to the school's preference. The
+approval workflow helps maintain consistent school messaging and prevents unauthorised communications.
+
+=== PAGE 11 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 11
+10. Ad

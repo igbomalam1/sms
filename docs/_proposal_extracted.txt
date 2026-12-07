@@ -1,0 +1,337 @@
+
+
+=== PAGE 1 ===
+DEVI SOFTWARE SOLUTIONS
+COMPLETE SCHOOL
+MANAGEMENT SYSTEM
+DEVI SOFTWARE SOLUTIONS X [SCHOOL NAME]
+A connected school. Clear records. Better decisions.
+PROPOSAL
+Prepared by Devi Software Solutions
+A comprehensive digital platform for school administration, academic delivery, staff accountability, parent
+engagement and financial management.
+Company: Devi Software Solutions   |   CAC: RC 9504147
+Email: ibngahd01@gmail.com   •   hi@devicodes.xyz
+Phone / WhatsApp: +2349042714164
+Partner office: Suite 220, Sansani Plaza, along Abuja/Keffi Expressway, Ado, Karu, Nasarawa State
+Brand colours: #081106 (dark), #FFFFFF (white), #4F9F34 (green).
+
+=== PAGE 2 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 2
+1. Why a school needs an integrated management
+system
+School activities are often spread across paper registers, spreadsheets and messaging groups. This can make it
+difficult for management to see what is happening, for teachers to keep records current and for parents to receive
+timely information.
+The Devi School Management System brings these activities into one connected platform. It gives school owners a
+clearer view of operations, helps staff manage their responsibilities and gives parents direct access to approved
+information about their children.
+ACCOUNTABILITY EFFICIENCY TRUST & CLARITY
+Monitor staff punctuality, student
+attendance, lesson progress and school
+activities through traceable records.
+Reduce repetitive paperwork with
+organised workflows, automatic
+calculations and digital records.
+Give parents access to attendance,
+results, payment history and approved
+communication.
+One platform for the whole school
+TEACHER
+DRAFT
+APPROVER
+✓
+The modules in this proposal form one integrated system, not separate packages that the school must purchase
+individually.
+
+=== PAGE 3 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 3
+2. The school owner's command centre
+A compulsory management dashboard gives the owner and authorised administrators a central view of school
+operations.
+Management can review:
+• Student and staff population.
+• Daily staff attendance, late arrivals and absences.
+• Student attendance submissions, teacher verification and checkout status.
+• Weekly lesson completion and outstanding curriculum activities.
+• Test, examination and result-processing status.
+• School fees received, outstanding balances and payment summaries.
+• Payroll summaries and salary processing status.
+• Communications awaiting approval and upcoming school activities.
+Reports can be filtered by date, term, class, subject, department or staff member. Management can open the
+underlying records where permissions allow. The school can configure who may approve results, publish
+communications, generate attendance codes, apply record restrictions and authorise financial actions. Sensitive
+actions are logged.
+
+=== PAGE 4 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 4
+3. Staff attendance: daily, individual verification
+Each attendance code is linked to a staff member and a specific school day.
+TEACHER GATE PERSON
+DAILY CODE
+ENTER
+✓
+TIME SAVED
+Daily operating process
+• At the end of each day, the principal or authorised administrator generates codes for the next school day.
+• The system creates a unique code for each staff member, linked to that person's registered name and staff ID.
+• The administrator can print the codes or share them through WhatsApp with designated gate personnel.
+• When a teacher arrives, the gateman provides the code assigned to that teacher.
+• The teacher logs into their account and enters the code. The system validates it and records the check-in time.
+Codes change daily, are date-specific, belong to one staff account, expire after their assigned date and cannot be
+reused after successful check-in. Only authorised personnel can generate them. Management can review
+attendance history and punctuality reports.
+
+=== PAGE 5 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 5
+4. Student attendance: parent submission and
+teacher verification
+A parent-submitted check-in is not treated as confirmed attendance until the teacher verifies the student's physical
+presence.
+PARENT
+PENDING
+TEACHER
+✓
+VERIFIED
+Arrival workflow
+• The parent records the child's check-in through the portal, from home or after reaching school.
+• The system records the submission time and marks attendance as pending verification.
+• The assigned teacher checks that the student is physically present.
+• The teacher confirms presence; the system records the verification time and updates the attendance status.
+Checkout workflow
+• At closing time, the teacher records the student's checkout.
+• The system records departure time and makes the status available to authorised personnel.
+• Parents can receive a departure notification where notifications are enabled.
+• Missing checkout records and exceptional departures can be reviewed by management.
+This helps distinguish between a parent reporting that a child has left home and a teacher confirming that the child
+actually arrived. The school can also maintain authorised pickup persons and record who collected a student.
+
+=== PAGE 6 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 6
+5. Academic management and weekly teaching
+progress
+Teachers receive a structured workspace for the classes and subjects assigned to them.
+Teaching and curriculum management
+• Allocate teachers to classes, arms and subjects.
+• Maintain lesson plans, schemes of work, academic calendars and examination schedules.
+• Give teachers access to approved lesson materials and weekly teaching plans relevant to their assignments.
+• Allow teachers to record the topic taught, add a lesson summary and note learning challenges.
+• Create homework and assignments from topics taught, set deadlines and record submissions, grades and feedback.
+Weekly teaching progress and achievement
+TEACHER
+Lesson 1
+Lesson 2
+Lesson 3
+WEEKLY REPORT
+• Teachers tick off lessons completed against the weekly plan.
+• They record weekly achievements, topics requiring revision and lessons not completed, including reasons.
+• They submit weekly progress for management review.
+• Management compares scheduled lessons with completed lessons and identifies gaps in curriculum coverage.
+This creates a record of what was planned, what was taught and what remains outstanding, helping management
+review curriculum coverage and support staff.
+
+=== PAGE 7 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 7
+6. Tests, examinations and result processing
+The platform organises assessment from question preparation through marking, approval and parent access.
+Question bank and examination preparation
+• Maintain questions by subject, class, topic and difficulty.
+• Allow teachers to select approved questions from school learning materials and brochures, or create new questions.
+• Prepare papers with instructions, duration and mark allocation; save drafts and print with one action.
+• Maintain examination schedules and assessment records.
+Continuous assessment and automatic computation
+• Record tests, assignments, classwork and other continuous assessment scores.
+• Apply the school's configured assessment structure to examination marks.
+• Automatically calculate totals, grades, remarks and configured result fields.
+• Automatically mark suitable objective questions; teachers mark subjective responses.
+• Allow authorised staff to review and approve results before publication.
+Result access and release control
+• Parents can view approved results online, download PDFs or print them.
+• Parents can request to collect printed results from the school.
+• Management can restrict selected record or result access for documented reasons, including outstanding school or
+examination fees.
+• Restrictions are configurable by record type, with the reason and responsible administrator recorded.
+Result corrections and changes to published records require appropriate permission and leave an audit trail. The school can configure
+grading scales, assessment weights, report formats and promotion rules.
+
+=== PAGE 8 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 8
+7. Parent and student portals
+The parent portal gives families a direct way to follow school activities and their children's progress.
+Parent portal
+• One parent account can be linked to all their children enrolled in the school.
+• View attendance submissions, teacher verification, checkout records and available notifications.
+• Access approved test scores, examination results, assignments and academic reports.
+• View approved teacher feedback, school announcements, timetables and academic calendars.
+• Review invoices, payment history, receipts and outstanding balances.
+• Download or print approved results, or request a printed copy from the school.
+Student portal
+• Access permitted academic records, assignments, timetables and learning materials.
+• View published results and teacher feedback where enabled.
+• Follow assignment deadlines and relevant academic activities.
+Access without a smartphone
+The portal is web-based and designed for phones, tablets and computers. Parents can use a school computer or
+another internet-enabled device. Student name and ID should identify the correct student, but should not be the
+only authentication factor; the school should issue a secure access PIN or credential and provide a controlled
+recovery process.
+
+=== PAGE 9 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 9
+8. Financial management and payroll
+The platform connects student fee accounts, payment records and staff salary administration.
+PARENT
+PAYMENT RECEIPT
+Student fees and payment management
+• Configure fee schedules, invoices, levies, discounts and approved concessions.
+• Maintain a separate financial account for each student.
+• Allow parents to review charges, payments and outstanding balances.
+• Support online payments through an integrated provider and manual recording of approved bank transfers or cash.
+• Confirm online transactions through the payment provider before updating balances.
+• Generate digital receipts, retain transaction references and support approved instalment plans.
+• Provide management with collections, outstanding balances and termly financial reports.
+Staff payroll and salary management
+• Maintain confidential salary profiles, basic salary and approved allowances.
+• Record authorised deductions, advances, bonuses and incentives.
+• Prepare monthly payroll for review and approval.
+• Record salary payments, maintain payroll history and generate payslips.
+Financial access is restricted to authorised owners, administrators and finance personnel. Teachers and other staff do not
+automatically see parent contact details or student financial records.
+
+=== PAGE 10 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 10
+9. Communication, approvals and school
+engagement
+Official communication is managed centrally so the school retains control over what is sent to parents and staff.
+TEACHER
+DRAFT
+APPROVER
+✓
+Communication workflow
+• Teachers can draft parent feedback, student observations, class announcements and assignment updates.
+• Draft communications remain pending until approved by a principal, administrator or owner with the appropriate
+permission.
+• Approvers can approve, reject or request changes.
+• The system records who created, reviewed and approved each communication, including the time.
+• Approved notices can be published to relevant parents, students or staff.
+Notification channels
+The platform can provide portal notifications and support email and SMS integrations. SMS and other usage-based
+third-party services should be priced transparently and configured according to the school's preference. The
+approval workflow helps maintain consistent school messaging and prevents unauthorised communications.
+
+=== PAGE 11 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 11
+10. Additional integrated school operations
+The complete platform also accommodates these operational areas within the agreed system scope.
+MODULE CAPABILITIES
+Admissions and student
+records
+Admission enquiries, applicant records, enrolment, student profiles, transfers, promotion,
+graduation and academic history.
+Staff administration Employment records, departments, duties, leave applications and approvals, attendance
+history and activity records.
+Library and resources Book catalogue, borrowing and returns, overdue records, student borrowing history and
+learning resources.
+Transport Bus and driver records, routes, student allocation, transport fees and boarding or drop-off
+records.
+Student welfare Restricted health and emergency information, health incidents, disciplinary records,
+counselling and learning support notes.
+Reporting and data Academic analysis, class comparisons, downloadable reports, spreadsheet imports, data
+exports and multi-term records.
+These capabilities follow school policy and configured permissions. Sensitive welfare and health information receives stricter access
+controls.
+
+=== PAGE 12 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 12
+11. User roles, privacy and security
+Each person receives an individual account and access limited to the information and actions required for their
+responsibilities.
+ROLE TYPICAL ACCESS
+Owner / super administrator School-wide oversight, configuration, financial and operational reports, permissions and
+approvals.
+Principal / administrator Assigned school administration, staff and student operations, attendance codes, approvals and
+reporting.
+Teachers Assigned classes and subjects, attendance verification, lesson plans, assignments, scores and
+approved feedback drafts.
+Accountants Fee accounts, invoices, receipts, payments, reconciliation and payroll tasks where authorised.
+Gate personnel Attendance code distribution and assigned student arrival or collection verification tasks.
+Parents / guardians Their linked children's permitted attendance, academic, communication and financial records.
+Students Their own permitted assignments, timetable, learning materials and published academic
+records.
+Security and accountability controls
+• Individual staff accounts; shared devices do not mean shared credentials.
+• Password or secure PIN authentication, controlled account recovery and automatic logout after inactivity.
+• Role-based permissions and the ability to revoke access when a staff member leaves.
+• Audit logs for sensitive actions, approvals and changes to academic or financial records.
+• Secure data transmission, appropriate encryption, regular backups and recovery arrangements.
+• Privacy controls designed with applicable Nigerian data protection requirements in mind.
+The school retains ownership of its school records and should be able to request data exports in agreed formats. Retention, recovery
+and service-level arrangements should be documented during implementation.
+
+=== PAGE 13 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 13
+12. Investment and operating model
+A straightforward deployment payment followed by a per-student, per-term maintenance contribution.
+COST AMOUNT BASIS
+Initial deployment and activation ₦100,000 One-time payment
+Nursery and Primary student fee ₦300 Per student, per term
+Secondary student fee ₦500 Per student, per term
+What the one-time deployment payment covers
+• Domain registration and first-year hosting arrangements.
+• Initial server and database deployment and configuration.
+• School-specific platform setup and activation.
+• A free school landing/front page.
+• Initial school structure, account setup and onboarding.
+What the termly student fee supports
+• Ongoing hosting and server maintenance.
+• Database maintenance and infrastructure services.
+• Server capacity upgrades as required.
+• Software maintenance and routine updates.
+• Data backups and ongoing platform operation.
+• Technical support within the agreed support scope.
+Illustrative termly calculation
+STUDENT GROUP NUMBER RATE TERM TOTAL
+Nursery / Primary 300 ₦300 ₦90,000
+Secondary 200 ₦500 ₦100,000
+Total 500 — ₦190,000
+For this example, the initial deployment payment is ₦100,000 and the recurring student fee is ₦190,000 per term. Actual termly fees
+are calculated using the school's enrolled student numbers in each section.
+Cost transparency
+The termly fee is intended to remove the need for the school to separately manage annual domain, database and
+server renewals. Payment gateway charges, SMS charges and other third-party usage-based costs should be
+disclosed separately where they apply. Work outside the agreed scope can be quoted separately.
+
+=== PAGE 14 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 14
+13. Deployment and school onboarding
+The platform is configured around the school's structure and operating policies.
+• Confirm school identity, sections, classes, arms, subjects and academic calendar.
+• Set up owner, administrator, teacher, finance and gate personnel accounts.
+• Configure attendance rules, daily code generation, student verification and checkout procedures.
+• Configure grading scales, assessment weights, report card formats and examination settings.
+• Set up fee schedules, payment methods, approval workflows and payroll rules.
+• Import available student and staff records from agreed spreadsheets.
+• Apply school branding to the portal, report cards, receipts and landing page.
+• Train designated users and test the main workflows before school-wide use.
+A connected school, with clearer control
+The Devi School Management System is designed to give school owners visibility across the institution, help
+teachers focus on teaching, support parents with timely and transparent information, and keep important school
+records organised and traceable.
+DEVI SOFTWARE SOLUTIONS
+Built Different. Built Full Stack.
+Email: ibngahd01@gmail.com | hi@devicodes.xyz
+Phone / WhatsApp: +2349042714164
+CAC: RC 9504147
+Partner office: Suite 220, Sansani Plaza, along Abuja/Keffi Expressway, Ado, Karu, Nasarawa State

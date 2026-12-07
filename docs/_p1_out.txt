@@ -1,0 +1,146 @@
+﻿
+
+=== PAGE 1 ===
+DEVI SOFTWARE SOLUTIONS
+COMPLETE SCHOOL
+MANAGEMENT SYSTEM
+DEVI SOFTWARE SOLUTIONS X [SCHOOL NAME]
+A connected school. Clear records. Better decisions.
+PROPOSAL
+Prepared by Devi Software Solutions
+A comprehensive digital platform for school administration, academic delivery, staff accountability, parent
+engagement and financial management.
+Company: Devi Software Solutions   |   CAC: RC 9504147
+Email: ibngahd01@gmail.com   ΓÇó   hi@devicodes.xyz
+Phone / WhatsApp: +2349042714164
+Partner office: Suite 220, Sansani Plaza, along Abuja/Keffi Expressway, Ado, Karu, Nasarawa State
+Brand colours: #081106 (dark), #FFFFFF (white), #4F9F34 (green).
+
+=== PAGE 2 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 2
+1. Why a school needs an integrated management
+system
+School activities are often spread across paper registers, spreadsheets and messaging groups. This can make it
+difficult for management to see what is happening, for teachers to keep records current and for parents to receive
+timely information.
+The Devi School Management System brings these activities into one connected platform. It gives school owners a
+clearer view of operations, helps staff manage their responsibilities and gives parents direct access to approved
+information about their children.
+ACCOUNTABILITY EFFICIENCY TRUST & CLARITY
+Monitor staff punctuality, student
+attendance, lesson progress and school
+activities through traceable records.
+Reduce repetitive paperwork with
+organised workflows, automatic
+calculations and digital records.
+Give parents access to attendance,
+results, payment history and approved
+communication.
+One platform for the whole school
+TEACHER
+DRAFT
+APPROVER
+Γ£ô
+The modules in this proposal form one integrated system, not separate packages that the school must purchase
+individually.
+
+=== PAGE 3 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 3
+2. The school owner's command centre
+A compulsory management dashboard gives the owner and authorised administrators a central view of school
+operations.
+Management can review:
+ΓÇó Student and staff population.
+ΓÇó Daily staff attendance, late arrivals and absences.
+ΓÇó Student attendance submissions, teacher verification and checkout status.
+ΓÇó Weekly lesson completion and outstanding curriculum activities.
+ΓÇó Test, examination and result-processing status.
+ΓÇó School fees received, outstanding balances and payment summaries.
+ΓÇó Payroll summaries and salary processing status.
+ΓÇó Communications awaiting approval and upcoming school activities.
+Reports can be filtered by date, term, class, subject, department or staff member. Management can open the
+underlying records where permissions allow. The school can configure who may approve results, publish
+communications, generate attendance codes, apply record restrictions and authorise financial actions. Sensitive
+actions are logged.
+
+=== PAGE 4 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 4
+3. Staff attendance: daily, individual verification
+Each attendance code is linked to a staff member and a specific school day.
+TEACHER GATE PERSON
+DAILY CODE
+ENTER
+Γ£ô
+TIME SAVED
+Daily operating process
+ΓÇó At the end of each day, the principal or authorised administrator generates codes for the next school day.
+ΓÇó The system creates a unique code for each staff member, linked to that person's registered name and staff ID.
+ΓÇó The administrator can print the codes or share them through WhatsApp with designated gate personnel.
+ΓÇó When a teacher arrives, the gateman provides the code assigned to that teacher.
+ΓÇó The teacher logs into their account and enters the code. The system validates it and records the check-in time.
+Codes change daily, are date-specific, belong to one staff account, expire after their assigned date and cannot be
+reused after successful check-in. Only authorised personnel can generate them. Management can review
+attendance history and punctuality reports.
+
+=== PAGE 5 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 5
+4. Student attendance: parent submission and
+teacher verification
+A parent-submitted check-in is not treated as confirmed attendance until the teacher verifies the student's physical
+presence.
+PARENT
+PENDING
+TEACHER
+Γ£ô
+VERIFIED
+Arrival workflow
+ΓÇó The parent records the child's check-in through the portal, from home or after reaching school.
+ΓÇó The system records the submission time and marks attendance as pending verification.
+ΓÇó The assigned teacher checks that the student is physically present.
+ΓÇó The teacher confirms presence; the system records the verification time and updates the attendance status.
+Checkout workflow
+ΓÇó At closing time, the teacher records the student's checkout.
+ΓÇó The system records departure time and makes the status available to authorised personnel.
+ΓÇó Parents can receive a departure notification where notifications are enabled.
+ΓÇó Missing checkout records and exceptional departures can be reviewed by management.
+This helps distinguish between a parent reporting that a child has left home and a teacher confirming that the child
+actually arrived. The school can also maintain authorised pickup persons and record who collected a student.
+
+=== PAGE 6 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 6
+5. Academic management and weekly teaching
+progress
+Teachers receive a structured workspace for the classes and subjects assigned to them.
+Teaching and curriculum management
+ΓÇó Allocate teachers to classes, arms and subjects.
+ΓÇó Maintain lesson plans, schemes of work, academic calendars and examination schedules.
+ΓÇó Give teachers access to approved lesson materials and weekly teaching plans relevant to their assignments.
+ΓÇó Allow teachers to record the topic taught, add a lesson summary and note learning challenges.
+ΓÇó Create homework and assignments from topics taught, set deadlines and record submissions, grades and feedback.
+Weekly teaching progress and achievement
+TEACHER
+Lesson 1
+Lesson 2
+Lesson 3
+WEEKLY REPORT
+ΓÇó Teachers tick off lessons completed against the weekly plan.
+ΓÇó They record weekly achievements, topics requiring revision and lessons not completed, including reasons.
+ΓÇó They submit weekly progress for management review.
+ΓÇó Management compares scheduled lessons with completed lessons and identifies gaps in curriculum coverage.
+This creates a record of what was planned, what was taught and what remains outstanding, helping management
+review curriculum coverage and support staff.
+
+=== PAGE 7 ===
+DEVI SOFTWARE SOLUTIONS
+SCHOOL MANAGEMENT SYSTEM PROPOSAL 7
+6. Tests, examinations and result processing
+The platform organises assessment from question preparation through marking, approval and parent access.
+Question bank and examination preparation
+ΓÇó Maintain questions by subject, class, topic and difficulty.
+ΓÇó Allow teachers to select approved questions from school learning materials and brochures, or create new questions.
+ΓÇó Prepare papers with instructions, duration and mark allocation; save drafts and print with
